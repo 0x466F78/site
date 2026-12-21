@@ -1,0 +1,7 @@
+{{- /* Renders params.footer of the site in a footer, or nothing if it isn't
+       set. */ -}}
+{{- with site.Params.footer }}
+<footer>
+    <span>{{ . }}</span>
+</footer>
+{{- end }}

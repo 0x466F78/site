@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xyz</title>
+		<link>http://localhost:1313/blog/</link>
+		<description>Recent content on Xyz</description>
+		<generator>Hugo</generator>
+		<language>id-ID</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 20:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CPU From Scratch</title>
+				<link>http://localhost:1313/blog/cpu-from-scratch/</link>
+				<pubDate>Sun, 20 Dec 2026 20:00:00 +0700</pubDate>
+				<guid>http://localhost:1313/blog/cpu-from-scratch/</guid>
+				<description>&lt;p&gt;Komunitas Xyz sedang menyiapkan &lt;em&gt;CPU From Scratch&lt;/em&gt;, proyek dokumentasi terbuka yang memandu siapa pun membangun prosesor RISC-V &lt;em&gt;single-cycle&lt;/em&gt; dari nol.&lt;/p&gt;&#xA;&lt;p&gt;Pembahasan disusun bertahap, mulai dari fondasi rangkaian logika digital dan HDL, perancangan mikroarsitektur RISC-V, serta verifikasi fungsional, lalu berlanjut ke sintesis dan implementasi pada FPGA hingga penulisan program &lt;em&gt;bare-metal&lt;/em&gt; berbasis &lt;em&gt;assembly&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,11 @@
+baseURL = 'https://example.com/'          
+defaultContentLanguage = 'id'          
+locale = 'id-ID'               
+title = 'Xyz'                      
+theme = 'notrack'                     
+
+[params]
+siteHeading = 'Xyz'                     
+mainSections = ['blog']                 
+showTaxonomyLinks = false
+showBlogLatest = false                   
