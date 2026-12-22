@@ -1,3 +1,3 @@
 # RISC-V Indonesia
 
-Repositori komunitas semikonduktor Indonesia.
+Repositori website resmi komunitas RISC-V Indonesia.
