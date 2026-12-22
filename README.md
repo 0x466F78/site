@@ -1,3 +1,3 @@
-# Open Silicon
+# RISC-V Indonesia
 
-Repositori situs resmi komunitas semikonduktor Indonesia.
+Repositori komunitas semikonduktor Indonesia.

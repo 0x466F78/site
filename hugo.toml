@@ -1,11 +1,13 @@
-baseURL = 'https://opensilicon.pages.dev'          
-defaultContentLanguage = 'id'          
-locale = 'id-ID'               
-title = 'Xyz'                      
-theme = 'notrack'                     
+baseURL = 'https://riscv.pages.dev'
+defaultContentLanguage = 'id'
+locale = 'id-ID'
+title = 'RISC-V Indonesia'
+theme = 'notrack'
 
 [params]
-siteHeading = 'Xyz'                     
-mainSections = ['blog']                 
+siteHeading = 'Xyz'
+description = 'Komunitas semikonduktor terbuka untuk mempelajari dan mengembangkan ekosistem RISC-V di Indonesia.'
+author = 'RISC-V Indonesia'
+mainSections = ['blog']
 showTaxonomyLinks = false
-showBlogLatest = false                   
+showBlogLatest = false
