@@ -1,5 +1,3 @@
-# RISC-V Indonesia
-
 RISC-V Indonesia adalah komunitas semikonduktor terbuka bagi pelajar, akademisi, dan praktisi yang ingin mempelajari serta mengembangkan ekosistem RISC-V di Indonesia. Komunitas ini menyediakan materi pembelajaran, dokumentasi, forum diskusi, dan ruang kolaborasi proyek. Untuk memulai, kunjungi forum diskusi di `riscv.discourse.group`, lalu pilih kategori sesuai topik yang ingin dipelajari.
 
 Materi disusun mengikuti alur belajar dari dasar hingga implementasi fisik.
