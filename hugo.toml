@@ -5,7 +5,7 @@ title = 'RISC-V Indonesia'
 theme = 'notrack'
 
 [params]
-siteHeading = 'Xyz'
+siteHeading = 'x'
 description = 'Komunitas semikonduktor terbuka untuk mempelajari dan mengembangkan ekosistem RISC-V di Indonesia.'
 author = 'RISC-V Indonesia'
 mainSections = ['blog']
