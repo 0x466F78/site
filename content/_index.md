@@ -3,10 +3,6 @@ title: 'RISC-V Indonesia'
 type: home
 ---
 
-Roadmap belajar membangun prosesor RISC-V dari dasar: simulasi di Logisim, implementasi di FPGA, hingga tapeout ASIC dan bring-up.
+Pelajari cara membangun prosesor RISC-V dari nol — dirancang khusus untuk pemula. Mulai dari simulasi di Logisim, implementasi di FPGA, hingga desain ASIC.
 
-Cakupan materi sengaja dibuat ringkas. Hanya materi inti yang benar-benar dibutuhkan, tanpa topik lanjutan yang belum perlu.
-
-Dokumentasi ini masih dalam tahap pengembangan. Materi saat ini masih berupa placeholder karena struktur, arah, dan desain dokumentasi sedang ditinjau.
-
-Untuk belajar bersama, berdiskusi, dan berbagi progres, gabung ke Forum [RISC-V Indonesia](https://riscv.discourse.group/).
+Punya pertanyaan atau ingin berbagi progres? Gabung ke Forum [RISC-V Indonesia](https://riscv.discourse.group/) untuk diskusi, tanya jawab, dan kolaborasi bersama komunitas.
