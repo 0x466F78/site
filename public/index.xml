@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RISC-V Indonesia</title>
+    <link>http://localhost:1313/index.html</link>
+    <description>Roadmap belajar membangun prosesor RISC-V dari dasar: simulasi di Logisim, implementasi di FPGA, hingga tapeout ASIC dan bring-up.&#xA;Cakupan materi sengaja dibuat ringkas. Hanya materi inti yang benar-benar dibutuhkan, tanpa topik lanjutan yang belum perlu.&#xA;Dokumentasi ini masih dalam tahap pengembangan. Materi saat ini masih berupa placeholder karena struktur, arah, dan desain dokumentasi sedang ditinjau.&#xA;Untuk belajar bersama, berdiskusi, dan berbagi progres, gabung ke Forum RISC-V Indonesia.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Digital Logic</title>
+      <link>http://localhost:1313/1-digital-logic/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/1-digital-logic/index.html</guid>
+      <description>Pelajari dasar logika digital di simulator. Mulai dari sistem bilangan (biner, desimal, heksadesimal, signed/unsigned, two’s complement) dan gerbang logika (AND, OR, NOT, XOR). Lanjut ke blok kombinasional (multiplexer, decoder, adder/subtractor), serta blok sekuensial (flip-flop, register, counter).</description>
+    </item>
+    <item>
+      <title>Architecture</title>
+      <link>http://localhost:1313/2-arsitektur/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/2-arsitektur/index.html</guid>
+      <description>Pelajari RV32I dari sisi programmer: register x0–x31 (x0 = 0), PC 32-bit, memori byte-addressable little-endian, serta format instruksi R, I, S, B, U, J (opcode, funct3, funct7, immediate). Pahami instruksi inti: aritmetika, logika, shift, load/store, branch, JAL/JALR, LUI/AUIPC. Praktikkan Assembly sederhana dengan label, loop, dan subroutine, lalu jalankan di simulator.</description>
+    </item>
+    <item>
+      <title>Microarchitecture</title>
+      <link>http://localhost:1313/3-microarchitecture/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/3-microarchitecture/index.html</guid>
+      <description>Rangkai CPU RV32I single-cycle dan SoC mini di Logisim Evolution. Bangun datapath (PC, instruction memory, register file 32×32-bit, immediate generator, ALU, branch comparator, next-PC, writeback) beserta control unit (decoder, main control unit, tabel control signal). Tambahkan memory map, address decoder, ROM, RAM, GPIO LED, dan UART TX sederhana. Muat program .hex ke ROM, jalankan, dan amati hasilnya di LED atau UART.</description>
+    </item>
+    <item>
+      <title>HDL</title>
+      <link>http://localhost:1313/4-hdl/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/4-hdl/index.html</guid>
+      <description>Pelajari dasar Verilog untuk rancangan yang bisa disintesis: module, port, wire/reg, parameter, bit slicing, operator, dan instantiation. Terapkan logika kombinasional (assign / always @(*)) serta sekuensial (always @(posedge clk), reset). Buat testbench sederhana dengan stimulus dan waveform.</description>
+    </item>
+    <item>
+      <title>RTL Design</title>
+      <link>http://localhost:1313/5-rtl-design/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/5-rtl-design/index.html</guid>
+      <description>Implementasikan CPU RV32I dan SoC dari Logisim ke Verilog yang sinkron dan siap sintesis. Fokus pada PC, register file (2 read + 1 write), load/store, dan sign extension. Lengkapi SoC dengan ROM, RAM, GPIO, dan UART TX. Verifikasi menggunakan testbench sederhana dan program uji .hex di boot ROM.</description>
+    </item>
+    <item>
+      <title>FPGA</title>
+      <link>http://localhost:1313/6-fpga/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/6-fpga/index.html</guid>
+      <description>Bawa SoC ke papan FPGA. Pahami alur dasar: sintesis, place &amp; route, bitstream, dan JTAG; atur pin constraint dan clock constraint sederhana. Setelah bitstream diunggah, uji LED GPIO dan UART melalui program Assembly yang mengakses MMIO.</description>
+    </item>
+  </channel>
+</rss>

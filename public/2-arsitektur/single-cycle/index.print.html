@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html id="R-html" lang="en-us" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="print">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.172.4">
+    <meta name="generator" content="Relearn 9.7.1+63f850a8e03f61c04bdb3eba620ff794dd3aead5">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Assembly :: RISC-V Indonesia">
+    <meta property="og:url" content="http://localhost:1313/2-arsitektur/single-cycle/index.html">
+    <meta property="og:site_name" content="RISC-V Indonesia">
+    <meta property="og:title" content="Assembly :: RISC-V Indonesia">
+    <meta property="og:locale" content="en_us">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Architecture">
+    <meta itemprop="name" content="Assembly :: RISC-V Indonesia">
+    <title>Assembly :: RISC-V Indonesia</title>
+    <link href="http://localhost:1313/2-arsitektur/single-cycle/index.html" rel="canonical" type="text/html" title="Assembly :: RISC-V Indonesia">
+    <link href="/css/theme-search.3cd2e82b8bd89e5124441abc13d2010762faf43b2f061082508fea96bf08e769.css" rel="stylesheet">
+    <script data-src="/js/theme-search.ef7b0e7b0ee27d0895bcbaf818fc81ce.6c288d85574f10fca55fa66db967e21a0213ddc197e7927cdbfc8408f81c0400.js" data-home="/" data-language-name="en" data-rel-base-path="../.." data-rel-base-uri="../.." id="R-search-page-config"></script>
+    <script type="application/json" id="R-search-site-config">{
+      "indexFile": "searchindex.en.7768eee3392ef24bf811d532f7d1faa6df7271341b1bafab77537fdf0542eb02.js"
+    }</script>
+    <link href="/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet" media="print" class="R-async-style"><noscript><link href="/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet"></noscript>
+    <link href="/css/theme.25c346f2bb20832f42582ab03dcc8c06a8db5b039132825540b0a9e2798a90e7.css" rel="stylesheet">
+    <link href="/css/format-print.e96500f3f091a86deddfdeeeada2e9041a6e81da27af2e4eb09cc2c49d18a473.css" rel="stylesheet" id="R-format-style">
+    <script src="/js/theme-boot.1b87d0cfc3539542f61eecd3511a59e5.4d177a1eef2734d966299f0621b59bf424f1056a0661438d5b5ee772f3b17253.js"></script>
+  </head>
+  <body class="mobile-support print" data-origin="/2-arsitektur/single-cycle/index.html">
+    <a id="R-skiplink" href="#R-main">Skip to main content</a>
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <header id="R-topbar" class="default-animation">
+        <a id="R-logo" class="R-default layout-sidebar-row" href="/index.html">
+          <span class="logo-title default-animation">RISC-V Indonesia</span>
+        </a>
+        <div class="topbar-wrapper default-animation">
+          <div class="topbar-sidebar-divider default-animation"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar default-animation" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-nav" type="button" title="Menu (CTRL&#43;ALT&#43;n)" aria-expanded="false"><i class="fa-fw fas fa-bars" aria-hidden="true"></i> <span class="title">Menu</span></button></span>
+            </div>
+          </div>
+          <div class="topbar-area topbar-area-middle" data-area="middle">
+            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs">
+              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">RISC-V Indonesia</span></a><meta itemprop="position" content="1"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/2-arsitektur/index.html"><span itemprop="name">Architecture</span></a><meta itemprop="position" content="2"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Assembly</span><meta itemprop="position" content="3"></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-print default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/2-arsitektur/single-cycle/index.print.html" title="Print whole chapter (CTRL&#43;ALT&#43;p)"><i class="fa-fw fas fa-print" aria-hidden="true"></i> <span class="title">Print whole chapter</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-prev default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/2-arsitektur/index.html" title="Architecture (🡐)"><i class="fa-fw fas fa-chevron-left" aria-hidden="true"></i> <span class="title">Previous page</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-next default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/2-arsitektur/introduction/index.html" title="Introduction (🡒)"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i> <span class="title">Next page</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-more default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="More" aria-expanded="false"><i class="fa-fw fas fa-ellipsis-v" aria-hidden="true"></i> <span class="title">More</span></button></span>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div id="R-main-overlay"></div>
+      <main id="R-main" class="highlightable 2-arsitektur">
+        <div class="flex-block-wrapper">
+<article class="default" data-r-url="/2-arsitektur/single-cycle/index.html">
+  <div class="article-breadcrumbs">RISC-V Indonesia &gt; Architecture</div>
+  <header class="headline">
+  </header>
+
+<h1 id="assembly">Assembly</h1>
+
+
+  <footer class="footline">
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <script src="/js/theme-defer.0c8e5be27bd72aeffddf3a5756f8afac.c5388317b4c3af0a0a980f8e49b1ddfad92c3d08074e00c93793c79e22ea76f2.js" data-enable-block-code-wrap data-language-name="en" id="R-theme-page-config" defer></script>
+    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false" aria-label="Notifications" popover="manual"></div>
+  </body>
+</html>

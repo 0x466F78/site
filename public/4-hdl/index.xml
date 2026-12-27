@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HDL :: RISC-V Indonesia</title>
+    <link>http://localhost:1313/4-hdl/index.html</link>
+    <description>Pelajari dasar Verilog untuk rancangan yang bisa disintesis: module, port, wire/reg, parameter, bit slicing, operator, dan instantiation. Terapkan logika kombinasional (assign / always @(*)) serta sekuensial (always @(posedge clk), reset). Buat testbench sederhana dengan stimulus dan waveform.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/4-hdl/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dasar Verilog</title>
+      <link>http://localhost:1313/4-hdl/verilog/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/4-hdl/verilog/index.html</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

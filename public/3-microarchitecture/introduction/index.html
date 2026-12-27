@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html id="R-html" lang="en-us" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.172.4">
+    <meta name="generator" content="Relearn 9.7.1+63f850a8e03f61c04bdb3eba620ff794dd3aead5">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Introduction :: RISC-V Indonesia">
+    <meta property="og:url" content="http://localhost:1313/3-microarchitecture/introduction/index.html">
+    <meta property="og:site_name" content="RISC-V Indonesia">
+    <meta property="og:title" content="Introduction :: RISC-V Indonesia">
+    <meta property="og:locale" content="en_us">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Microarchitecture">
+    <meta itemprop="name" content="Introduction :: RISC-V Indonesia">
+    <title>Introduction :: RISC-V Indonesia</title>
+    <link href="/3-microarchitecture/introduction/index.print.html" rel="alternate" type="text/html" title="Introduction :: RISC-V Indonesia">
+    <link href="/css/theme-search.3cd2e82b8bd89e5124441abc13d2010762faf43b2f061082508fea96bf08e769.css" rel="stylesheet">
+    <script data-src="/js/theme-search.ef7b0e7b0ee27d0895bcbaf818fc81ce.6c288d85574f10fca55fa66db967e21a0213ddc197e7927cdbfc8408f81c0400.js" data-home="/" data-language-name="en" data-rel-base-path="../.." data-rel-base-uri="../.." id="R-search-page-config"></script>
+    <script type="application/json" id="R-search-site-config">{
+      "indexFile": "searchindex.en.7768eee3392ef24bf811d532f7d1faa6df7271341b1bafab77537fdf0542eb02.js"
+    }</script>
+    <link href="/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet" media="print" class="R-async-style"><noscript><link href="/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet"></noscript>
+    <link href="/css/theme.25c346f2bb20832f42582ab03dcc8c06a8db5b039132825540b0a9e2798a90e7.css" rel="stylesheet">
+    <link href="/css/format-html.620f7ce4807c3450e12e88fff82f93e828552963966cf3d98db8368eb9242412.css" rel="stylesheet" id="R-format-style">
+    <script src="/js/theme-boot.1b87d0cfc3539542f61eecd3511a59e5.4d177a1eef2734d966299f0621b59bf424f1056a0661438d5b5ee772f3b17253.js"></script>
+  </head>
+  <body class="mobile-support html" data-origin="/3-microarchitecture/introduction/index.html">
+    <a id="R-skiplink" href="#R-main">Skip to main content</a>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation">
+        <a id="R-logo" class="R-default layout-sidebar-row" href="/index.html">
+          <span class="logo-title default-animation">RISC-V Indonesia</span>
+        </a>
+        <search><form action="/search/index.html" method="get">
+          <div class="searchbox default-animation">
+            <button class="search-detail" type="submit" title="Open search page" aria-label="Open search page"><i class="fas fa-fw fa-search" aria-hidden="true"></i></button>
+            <input data-search-input name="search-by" class="search-by" type="search" aria-label="Search" placeholder="Search..." title="Search (CTRL+ALT+f)">
+            <button class="search-clear" type="button" data-search-clear="" title="Clear search" aria-label="Clear search"><i class="fas fa-fw fa-times" aria-hidden="true" title="Clear search"></i></button>
+          </div>
+        </form></search>
+      </div>
+      <div id="R-homelinks" class="default-animation">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks default-animation">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+      </div>
+      <nav id="R-content-wrapper" class="highlightable" aria-label="Menu">
+        <div id="R-scrollbar" aria-hidden="true"><div id="R-scrollbar-thumb"></div></div>
+        <div class="R-sidebarmenu R-shortcutmenu-main default-animation">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="" data-nav-id="/1-digital-logic/index.html"><a class="padding default-animation" href="/1-digital-logic/index.html">Digital Logic</a><label><input type="checkbox"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu Digital Logic</span></label><ul class="collapsible-menu">
+            <li class="" data-nav-id="/1-digital-logic/number-system/index.html"><a class="padding" href="/1-digital-logic/number-system/index.html">Number System</a></li></ul></li>
+            <li class="" data-nav-id="/2-arsitektur/index.html"><a class="padding default-animation" href="/2-arsitektur/index.html">Architecture</a><label><input type="checkbox"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu Architecture</span></label><ul class="collapsible-menu">
+            <li class="" data-nav-id="/2-arsitektur/introduction/index.html"><a class="padding" href="/2-arsitektur/introduction/index.html">Introduction</a></li>
+            <li class="" data-nav-id="/2-arsitektur/assembly/index.html"><a class="padding" href="/2-arsitektur/assembly/index.html">Assembly</a></li></ul></li>
+            <li class="parent " data-nav-id="/3-microarchitecture/index.html"><a class="padding default-animation" href="/3-microarchitecture/index.html">Microarchitecture</a><label><input type="checkbox" checked><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu Microarchitecture</span></label><ul class="collapsible-menu">
+            <li class="active " data-nav-id="/3-microarchitecture/introduction/index.html"><a class="padding" href="/3-microarchitecture/introduction/index.html" aria-current="page">Introduction</a></li>
+            <li class="" data-nav-id="/3-microarchitecture/single-cycle/index.html"><a class="padding" href="/3-microarchitecture/single-cycle/index.html">Single-Cycle</a></li></ul></li>
+            <li class="" data-nav-id="/4-hdl/index.html"><a class="padding default-animation" href="/4-hdl/index.html">Verilog HDL</a><label><input type="checkbox"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu Verilog HDL</span></label><ul class="collapsible-menu">
+            <li class="" data-nav-id="/4-hdl/introduction/index.html"><a class="padding" href="/4-hdl/introduction/index.html">Introduction</a></li></ul></li>
+            <li class="" data-nav-id="/5-rtl-design/index.html"><a class="padding default-animation" href="/5-rtl-design/index.html">RTL Design</a><label><input type="checkbox"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu RTL Design</span></label><ul class="collapsible-menu">
+            <li class="" data-nav-id="/5-rtl-design/introduction/index.html"><a class="padding" href="/5-rtl-design/introduction/index.html">Introduction</a></li></ul></li>
+            <li class="" data-nav-id="/6-fpga/index.html"><a class="padding default-animation" href="/6-fpga/index.html">FPGA</a><label><input type="checkbox"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i><span class="a11y-only">Submenu FPGA</span></label><ul class="collapsible-menu">
+            <li class="" data-nav-id="/6-fpga/introduction/index.html"><a class="padding" href="/6-fpga/introduction/index.html">Introduction</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts default-animation">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin" class="default-animation"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer" class="default-animation"></div>
+      </nav>
+    </aside>
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <header id="R-topbar" class="default-animation">
+        <div class="topbar-wrapper default-animation">
+          <div class="topbar-sidebar-divider default-animation"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar default-animation" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-nav" type="button" title="Menu (CTRL&#43;ALT&#43;n)" aria-expanded="false"><i class="fa-fw fas fa-bars" aria-hidden="true"></i> <span class="title">Menu</span></button></span>
+            </div>
+          </div>
+          <div class="topbar-area topbar-area-middle" data-area="middle">
+            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs" data-overflow-title="RISC-V Indonesia &gt; Microarchitecture &gt; Introduction">
+              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">RISC-V Indonesia</span></a><meta itemprop="position" content="1"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/3-microarchitecture/index.html"><span itemprop="name">Microarchitecture</span></a><meta itemprop="position" content="2"><span class="breadcrumbs-separator">&nbsp;>&nbsp;</span></li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Introduction</span><meta itemprop="position" content="3"></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-print default-animation" data-content-empty="disable" data-width-s="area-more" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/3-microarchitecture/introduction/index.print.html" title="Print whole chapter (CTRL&#43;ALT&#43;p)"><i class="fa-fw fas fa-print" aria-hidden="true"></i> <span class="title">Print whole chapter</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-prev default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/3-microarchitecture/index.html" title="Microarchitecture (🡐)"><i class="fa-fw fas fa-chevron-left" aria-hidden="true"></i> <span class="title">Previous page</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-next default-animation" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><a href="/3-microarchitecture/single-cycle/index.html" title="Single-Cycle (🡒)"><i class="fa-fw fas fa-chevron-right" aria-hidden="true"></i> <span class="title">Next page</span></a></span>
+            </div>
+            <div class="topbar-button topbar-button-more default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="More" aria-expanded="false"><i class="fa-fw fas fa-ellipsis-v" aria-hidden="true"></i> <span class="title">More</span></button></span>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div id="R-main-overlay"></div>
+      <main id="R-main" class="highlightable 3-microarchitecture">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="introduction">Introduction</h1>
+
+
+  <footer class="footline">
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <script src="/js/theme-defer.0c8e5be27bd72aeffddf3a5756f8afac.c5388317b4c3af0a0a980f8e49b1ddfad92c3d08074e00c93793c79e22ea76f2.js" data-enable-block-code-wrap data-language-name="en" id="R-theme-page-config" defer></script>
+    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false" aria-label="Notifications" popover="manual"></div>
+  </body>
+</html>

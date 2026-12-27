@@ -1,0 +1,54 @@
+# Identitas situs
+baseURL: https://example.org/
+locale: en-us
+title: RISC-V Indonesia
+
+# Tema
+theme: hugo-theme-relearn
+
+params:
+  # Sidebar & tampilan
+  disableLandingPageButton: true
+  collapsibleMenu: true
+  themeVariant:
+    - identifier: contrast-auto
+      auto:
+        - contrast-light
+        - contrast-dark
+
+  # Navigasi & tombol
+  disableToc: true
+  disableNextPrev: false
+  disablePrintButton: false
+
+  # Metadata disembunyikan
+  hideAuthorDate: true
+  hideAuthorName: true
+  hideAuthorEmail: true
+
+# Pengaturan tema
+build:
+  noJSConfigInAssets: true
+
+markup:
+  goldmark:
+    parser:
+      attribute:
+        block: true
+  highlight:
+    lineNumbersInTable: false
+    noClasses: false
+
+# Dukungan tombol cetak (print)
+outputs:
+  home:
+    - html
+    - rss
+    - print
+  section:
+    - html
+    - rss
+    - print
+  page:
+    - html
+    - print

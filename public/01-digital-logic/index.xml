@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Digital Logic :: RISC-V Indonesia</title>
+    <link>http://localhost:1313/01-digital-logic/index.html</link>
+    <description>Bab ini membangun intuisi dasar sebelum menyentuh prosesor. Fokusnya adalah memahami bagaimana sinyal biner 0 dan 1 diolah menjadi operasi, Setelah ini, Anda harus mampu merangkai blok digital dasar, memberi input, dan memverifikasi output sesuai harapan.&#xA;Alat yang digunakan adalah Logisim Evolution, simulator rangkaian digital gratis.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/01-digital-logic/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
