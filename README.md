@@ -1,11 +1,15 @@
 # RISC-V Indonesia
 
-Dokumentasi belajar membuat prosesor RISC-V untuk pemula, mulai dari simulasi di Logisim, implementasi di FPGA, hingga desain ASIC.
+Start from scratch — build your own RISC-V processor.
 
-## Status
+## Status Proyek
 
-Proyek ini masih dalam pengembangan aktif. Sebagian materi saat ini berupa *placeholder* karena struktur dan arah dokumentasi sedang ditinjau, sehingga perubahan besar dapat terjadi sewaktu-waktu.
+Proyek ini masih dalam pengembangan aktif — materi dapat berubah sewaktu-waktu.
 
-## Komunitas
+## Kontribusi
 
-Diskusi, tanya jawab, dan berbagi progres dilakukan melalui Forum [RISC-V Indonesia](https://riscv.discourse.group/).
+Kami terbuka untuk kontribusi dalam bentuk apa pun. Silakan buat *issue* sebelum mengirimkan *pull request*.
+
+## Lisensi
+
+Seluruh materi dilisensikan di bawah [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.id) — bebas disalin dan dimodifikasi untuk kepentingan apa pun, termasuk komersial, asalkan mencantumkan atribusi dan turunan berlisensi sama.

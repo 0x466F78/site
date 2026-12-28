@@ -3,7 +3,7 @@
   <channel>
     <title>RISC-V Indonesia</title>
     <link>http://localhost:1313/index.html</link>
-    <description>Roadmap belajar membangun prosesor RISC-V dari dasar: simulasi di Logisim, implementasi di FPGA, hingga tapeout ASIC dan bring-up.&#xA;Cakupan materi sengaja dibuat ringkas. Hanya materi inti yang benar-benar dibutuhkan, tanpa topik lanjutan yang belum perlu.&#xA;Dokumentasi ini masih dalam tahap pengembangan. Materi saat ini masih berupa placeholder karena struktur, arah, dan desain dokumentasi sedang ditinjau.&#xA;Untuk belajar bersama, berdiskusi, dan berbagi progres, gabung ke Forum RISC-V Indonesia.</description>
+    <description>Dokumentasi pembelajaran untuk merancang dan membangun prosesor RISC-V dari dasar — simulasi menggunakan Logisim, implementasi pada FPGA, hingga tahap desain ASIC.&#xA;Ini adalah titik awal bagi siapa pun yang ingin memahami cara kerjanya dengan membangun sendiri. Target akhirnya adalah prosesor RV32I lengkap dengan UART, GPIO, RAM, dan ROM.&#xA;Materi dibuat ramping — hanya berisi hal yang perlu, tanpa topik lanjutan.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
